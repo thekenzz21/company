@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
         :root {
-            --primary: #e0b97f;
-            --primary-dark: #b88a4a;
-            --primary-light: #f7e3c1;
-            --bg-dark: #10141a;
-            --bg-medium: #181e26;
-            --bg-light: #232a36;
-            --text-main: #f5f2ed;
-            --text-muted: #d2c6b2;
-            --accent: #e0b97f;
-            --gradient: linear-gradient(90deg, #e0b97f 0%, #f7e3c1 100%);
-            --shadow: 0 4px 32px #0005;
+            --primary: #94A3B8;
+            --primary-dark: #64748B;
+            --primary-light: #CBD5E1;
+            --bg-dark: #0F172A;
+            --bg-medium: #1E293B;
+            --bg-light: #334155;
+            --text-main: #F1F5F9;
+            --text-muted: #CBD5E1;
+            --accent: #94A3B8;
+            --gradient: linear-gradient(90deg, #94A3B8 0%, #CBD5E1 100%);
+            --shadow: 0 4px 32px rgba(0, 0, 0, 0.15);
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }

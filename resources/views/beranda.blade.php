@@ -23,7 +23,6 @@
                 <ul id="navMenu">
                     <li><a href="#about">About</a></li>
                     <li><a href="#features">Features</a></li>
-                    <li><a href="#timeline">Timeline</a></li>
                     <li><a href="#services">Services</a></li>
                     <li><a href="#properties">Properties</a></li>
                     <li><a href="#testimonials">Testimonial</a></li>
@@ -72,38 +71,6 @@
                 <i class="fas fa-users"></i>
                 <h4>Dedicated Support</h4>
                 <p>Our support team is always ready to help you, from onboarding to post-launch.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="timeline-section" id="timeline">
-        <div class="container">
-            <h2>Our Journey</h2>
-            <div class="timeline">
-                <div class="timeline-item left">
-                    <div class="timeline-content">
-                        <strong>2019</strong><br>
-                        AletraSoft founded by passionate developers.
-                    </div>
-                </div>
-                <div class="timeline-item right">
-                    <div class="timeline-content">
-                        <strong>2020</strong><br>
-                        Launched our first SaaS product for SMEs.
-                    </div>
-                </div>
-                <div class="timeline-item left">
-                    <div class="timeline-content">
-                        <strong>2022</strong><br>
-                        Expanded to mobile app and cloud solutions.
-                    </div>
-                </div>
-                <div class="timeline-item right">
-                    <div class="timeline-content">
-                        <strong>2024</strong><br>
-                        Serving clients internationally with innovative tech.
-                    </div>
-                </div>
             </div>
         </div>
     </section>
